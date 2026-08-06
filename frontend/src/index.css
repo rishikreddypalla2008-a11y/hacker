@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0b0d12;
+    color: #e2e8f0;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f1117;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3142;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4459;
+}
+
+/* Custom glow animation for AI scanning */
+@keyframes pulse-teal {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(45, 212, 191, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(45, 212, 191, 0.5);
+  }
+}
+
+.animate-pulse-teal {
+  animation: pulse-teal 2s infinite ease-in-out;
+}
