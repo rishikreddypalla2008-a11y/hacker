@@ -4,9 +4,76 @@
 
 @layer base {
   body {
-    background-color: #0b0d12;
+    background-color: #090b10;
     color: #e2e8f0;
+    overflow-x: hidden;
   }
+}
+
+/* Shimmering Glitter Text Effect */
+.text-glitter {
+  background: linear-gradient(
+    90deg,
+    #2dd4bf 0%,
+    #c084fc 25%,
+    #f472b6 50%,
+    #38bdf8 75%,
+    #2dd4bf 100%
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer-text 5s linear infinite;
+}
+
+@keyframes shimmer-text {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Glitter Shimmer Badge */
+.shimmer-badge {
+  background: linear-gradient(
+    110deg,
+    rgba(45, 212, 191, 0.15) 0%,
+    rgba(192, 132, 252, 0.3) 50%,
+    rgba(45, 212, 191, 0.15) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s linear infinite;
+}
+
+/* Glowing Border Effect */
+.border-glitter {
+  position: relative;
+}
+
+.border-glitter::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, #2dd4bf, #c084fc, #f472b6);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Background Ambient Glitter Sparkles */
+.bg-sparkles {
+  background-image: 
+    radial-gradient(circle at 20% 20%, rgba(192, 132, 252, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(45, 212, 191, 0.1) 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, rgba(244, 114, 182, 0.08) 0%, transparent 40%);
 }
 
 /* Custom subtle scrollbar */
@@ -16,28 +83,21 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #0f1117;
+  background: #090b10;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2a3142;
+  background: #2a3347;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3b4459;
+  background: #3b4760;
 }
 
-/* Custom glow animation for AI scanning */
-@keyframes pulse-teal {
-  0%, 100% {
-    box-shadow: 0 0 15px rgba(45, 212, 191, 0.2);
-  }
-  50% {
-    box-shadow: 0 0 30px rgba(45, 212, 191, 0.5);
-  }
-}
-
-.animate-pulse-teal {
-  animation: pulse-teal 2s infinite ease-in-out;
+/* Animated Scanner Laser */
+.scanner-laser {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #2dd4bf, #c084fc, transparent);
+  box-shadow: 0 0 15px #2dd4bf, 0 0 25px #c084fc;
 }
