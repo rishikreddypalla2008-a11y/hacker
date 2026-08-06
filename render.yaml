@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: aegis-ai-backend
+    name: safeeye-ai-backend
     env: node
     rootDir: backend
     buildCommand: npm install
@@ -13,9 +13,9 @@ services:
       - key: SUPABASE_SERVICE_ROLE_KEY
         value: mock-service-role-key
       - key: JWT_ACCESS_SECRET
-        value: aegis_jwt_access_super_secret_key_2026
+        value: safeeye_jwt_access_super_secret_key_2026
       - key: JWT_REFRESH_SECRET
-        value: aegis_jwt_refresh_super_secret_key_2026
+        value: safeeye_jwt_refresh_super_secret_key_2026
       - key: JWT_ACCESS_EXPIRY
         value: 15m
       - key: JWT_REFRESH_EXPIRY

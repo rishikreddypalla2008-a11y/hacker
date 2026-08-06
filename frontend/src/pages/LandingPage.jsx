@@ -50,7 +50,7 @@ export const LandingPage = () => {
           <div className="flex items-center justify-between pb-4 border-b border-dark-border">
             <div className="flex items-center gap-2 text-xs font-mono text-teal-400">
               <Terminal className="w-4 h-4 text-teal-400" />
-              <span>AegisAI Proxy Interceptor Demo</span>
+              <span>SafeEyeAI Proxy Interceptor Demo</span>
             </div>
             <Badge variant="teal" size="sm">
               Live Gateway Active

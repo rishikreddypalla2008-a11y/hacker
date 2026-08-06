@@ -54,7 +54,7 @@ export const RegisterPage = () => {
           <div className="p-3 rounded-2xl bg-teal-500/10 border border-teal-500/30 text-teal-400 w-fit mx-auto shadow-teal-glow">
             <ShieldCheck className="w-8 h-8" />
           </div>
-          <h2 className="text-2xl font-bold text-gray-100">Register Aegis Node</h2>
+          <h2 className="text-2xl font-bold text-gray-100">Register SafeEye Node</h2>
           <p className="text-xs text-gray-400">Join the enterprise zero-trust AI security network</p>
         </div>
 
@@ -93,7 +93,7 @@ export const RegisterPage = () => {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="sarah.chen@aegiscorp.internal"
+                placeholder="sarah.chen@safeeyecorp.internal"
                 className={`w-full bg-dark-base border ${
                   errors.email ? 'border-rose-500' : 'border-dark-border focus:border-teal-500'
                 } rounded-xl pl-10 pr-4 py-2.5 text-sm text-gray-100 placeholder-gray-500 focus:outline-none transition-colors`}

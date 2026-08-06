@@ -25,7 +25,7 @@ export const Shell = ({ children }) => {
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-teal-400 animate-pulse" />
-            <span className="font-semibold text-gray-400">AegisAI Security Gateway v1.0.4</span>
+            <span className="font-semibold text-gray-400">SafeEyeAI Security Gateway v1.0.4</span>
           </div>
           <p className="text-gray-500">
             Hackathon Build — Safeguarding Enterprise Data & AI Trust

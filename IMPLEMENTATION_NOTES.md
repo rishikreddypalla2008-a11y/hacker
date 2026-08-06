@@ -1,8 +1,8 @@
-# AegisAI Implementation Notes & Security Compliance Audit
+# SafeEyeAI Implementation Notes & Security Compliance Audit
 
 ## 1. Overview & Architecture Compliance
 
-AegisAI is an enterprise gateway frontend built for the **"AI Security, Privacy & Trust"** hackathon category. The application provides an isolated proxy frontend interface for prompt sanitization, social-engineering phishing analysis, behavioral anomaly monitoring, and cryptographic audit log verification.
+SafeEyeAI is an enterprise gateway frontend built for the **"AI Security, Privacy & Trust"** hackathon category. The application provides an isolated proxy frontend interface for prompt sanitization, social-engineering phishing analysis, behavioral anomaly monitoring, and cryptographic audit log verification.
 
 ---
 

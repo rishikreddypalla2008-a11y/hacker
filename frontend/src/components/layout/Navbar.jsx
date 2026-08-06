@@ -30,7 +30,7 @@ export const Navbar = () => {
             </div>
             <div>
               <span className="text-lg font-bold text-gray-100 tracking-tight flex items-center gap-1.5">
-                Aegis<span className="text-teal-400">AI</span>
+                SafeEye<span className="text-teal-400">AI</span>
               </span>
               <span className="block text-[10px] uppercase tracking-widest text-gray-400 font-mono">
                 Security Gateway

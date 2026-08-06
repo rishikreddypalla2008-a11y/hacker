@@ -1,7 +1,7 @@
 {
-  "name": "aegis-ai-backend",
+  "name": "safeeye-ai-backend",
   "version": "1.0.0",
-  "description": "Enterprise Express + Supabase backend gateway for AegisAI security prompt redaction, phishing analysis, anomaly detection, and hash-chained audit logging.",
+  "description": "Enterprise Express + Supabase backend gateway for SafeEyeAI security prompt redaction, phishing analysis, anomaly detection, and hash-chained audit logging.",
   "main": "src/server.js",
   "type": "module",
   "scripts": {

@@ -1,6 +1,6 @@
-# AegisAI Frontend — AI Security Gateway
+# SafeEyeAI Frontend — AI Security Gateway
 
-AegisAI is a modern React + Vite frontend application for enterprise AI prompt sanitization, phishing threat detection, behavioral anomaly tracking, and hash-chained audit logging.
+SafeEyeAI is a modern React + Vite frontend application for enterprise AI prompt sanitization, phishing threat detection, behavioral anomaly tracking, and hash-chained audit logging.
 
 ## Tech Stack
 - **Framework**: React 18 + Vite

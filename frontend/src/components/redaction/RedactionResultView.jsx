@@ -102,7 +102,7 @@ export const RedactionResultView = ({ result, prompt }) => {
             </div>
             <div>
               <h4 className="text-sm font-semibold text-gray-200 flex items-center gap-2">
-                AegisAI Provider Gateway Response
+                SafeEyeAI Provider Gateway Response
               </h4>
               <p className="text-xs text-gray-400">
                 Safe response automatically unmasked for original submitter only

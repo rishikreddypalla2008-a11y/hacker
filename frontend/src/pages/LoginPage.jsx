@@ -47,10 +47,10 @@ export const LoginPage = () => {
 
   const prefillRole = (type) => {
     if (type === 'employee') {
-      setEmail('alex.rivera@aegiscorp.internal');
+      setEmail('alex.rivera@safeeyecorp.internal');
       setPassword('EmployeePass123!');
     } else {
-      setEmail('elena.admin@aegiscorp.internal');
+      setEmail('elena.admin@safeeyecorp.internal');
       setPassword('AdminPass123!');
     }
     setErrors({});
@@ -66,7 +66,7 @@ export const LoginPage = () => {
           <div className="p-3 rounded-2xl bg-teal-500/10 border border-teal-500/30 text-teal-400 w-fit mx-auto shadow-teal-glow">
             <Shield className="w-8 h-8" />
           </div>
-          <h2 className="text-2xl font-bold text-gray-100">Sign In to AegisAI</h2>
+          <h2 className="text-2xl font-bold text-gray-100">Sign In to SafeEyeAI</h2>
           <p className="text-xs text-gray-400">Access your security gateway console & scan metrics</p>
         </div>
 
@@ -110,7 +110,7 @@ export const LoginPage = () => {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="name@aegiscorp.internal"
+                placeholder="name@safeeyecorp.internal"
                 className={`w-full bg-dark-base border ${
                   errors.email ? 'border-rose-500' : 'border-dark-border focus:border-teal-500'
                 } rounded-xl pl-10 pr-4 py-2.5 text-sm text-gray-100 placeholder-gray-500 focus:outline-none transition-colors`}

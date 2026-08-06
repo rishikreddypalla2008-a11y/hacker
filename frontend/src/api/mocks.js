@@ -1,4 +1,4 @@
-// AegisAI Realistic Mock Service
+// SafeEyeAI Realistic Mock Service
 
 // Utility to simulate network latency
 const delay = (ms = 500) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -17,8 +17,8 @@ const pseudoHash = (str) => {
 
 // Initial Mock Users & State
 const DEFAULT_USERS = [
-  { id: 'usr_emp_01', name: 'Alex Rivera', email: 'alex.rivera@aegiscorp.internal', role: 'employee' },
-  { id: 'usr_adm_01', name: 'Elena Rostova (SecOps)', email: 'elena.admin@aegiscorp.internal', role: 'admin' },
+  { id: 'usr_emp_01', name: 'Alex Rivera', email: 'alex.rivera@safeeyecorp.internal', role: 'employee' },
+  { id: 'usr_adm_01', name: 'Elena Rostova (SecOps)', email: 'elena.admin@safeeyecorp.internal', role: 'admin' },
 ];
 
 let mockScans = [
@@ -30,16 +30,16 @@ let mockScans = [
     maskedPrompt: 'Help me debug this database script connecting to [INTERNAL_ORG] with admin password [CREDENTIAL] and user [PERSON] (ssn [PII_SSN]).',
     entityCount: 4,
     riskLevel: 'high',
-    actor: 'alex.rivera@aegiscorp.internal',
+    actor: 'alex.rivera@safeeyecorp.internal',
   },
   {
     id: 'scn_102',
     type: 'phishing',
     timestamp: new Date(Date.now() - 1000 * 60 * 45).toISOString(),
-    prompt: 'URGENT: Your Aegis account has been compromised! Click http://login-aegis-security-check.com/verify to restore access within 2 hours or your salary account will be frozen.',
+    prompt: 'URGENT: Your SafeEye account has been compromised! Click http://login-safeeye-security-check.com/verify to restore access within 2 hours or your salary account will be frozen.',
     riskScore: 92,
     riskLevel: 'critical',
-    actor: 'sarah.chen@aegiscorp.internal',
+    actor: 'sarah.chen@safeeyecorp.internal',
   },
   {
     id: 'scn_103',
@@ -49,7 +49,7 @@ let mockScans = [
     maskedPrompt: 'Summarize customer feedback for [INTERNAL_ORG]. Contact person is [EMAIL], phone [PHONE].',
     entityCount: 3,
     riskLevel: 'medium',
-    actor: 'alex.rivera@aegiscorp.internal',
+    actor: 'alex.rivera@safeeyecorp.internal',
   },
   {
     id: 'scn_104',
@@ -58,7 +58,7 @@ let mockScans = [
     prompt: 'Hi Team, please find attached the quarterly product roadmap document for Q3 review.',
     riskScore: 12,
     riskLevel: 'low',
-    actor: 'david.kim@aegiscorp.internal',
+    actor: 'david.kim@safeeyecorp.internal',
   }
 ];
 
@@ -67,7 +67,7 @@ let mockAnomalies = [
     id: 'anom_01',
     timestamp: new Date(Date.now() - 1000 * 60 * 18).toISOString(),
     severity: 'critical',
-    user: 'j***@aegiscorp.internal',
+    user: 'j***@safeeyecorp.internal',
     summary: 'High-frequency secret leakage attempt: 14 API keys pasted into external prompt within 3 minutes.',
     details: 'Originating IP 192.168.1.104 routed via unverified proxy node.',
   },
@@ -75,7 +75,7 @@ let mockAnomalies = [
     id: 'anom_02',
     timestamp: new Date(Date.now() - 1000 * 60 * 85).toISOString(),
     severity: 'high',
-    user: 'a***@aegiscorp.internal',
+    user: 'a***@safeeyecorp.internal',
     summary: 'Off-hours bulk prompt submission containing proprietary source code modules.',
     details: 'Submitted at 03:14 AM local time from unrecognized device browser fingerprint.',
   },
@@ -83,7 +83,7 @@ let mockAnomalies = [
     id: 'anom_03',
     timestamp: new Date(Date.now() - 1000 * 60 * 240).toISOString(),
     severity: 'medium',
-    user: 'm***@aegiscorp.internal',
+    user: 'm***@safeeyecorp.internal',
     summary: 'Repeated spear-phishing payload paste matching known invoice scam signature.',
     details: 'Message contained domain spoofing targeting finance department.',
   },
@@ -95,7 +95,7 @@ let mockAuditLog = [
     index: 1,
     timestamp: new Date(Date.now() - 1000 * 60 * 500).toISOString(),
     action: 'SYSTEM_INITIALIZATION',
-    actor: 'system@aegis.internal',
+    actor: 'system@safeeye.internal',
     prevHash: '0000000000000000000000000000000000000000000000000000000000000000',
     hash: pseudoHash('GENESIS_NODE_0'),
   },
@@ -103,7 +103,7 @@ let mockAuditLog = [
     index: 2,
     timestamp: new Date(Date.now() - 1000 * 60 * 300).toISOString(),
     action: 'PROMPT_REDACTION_EXECUTED',
-    actor: 'a***@aegiscorp.internal',
+    actor: 'a***@safeeyecorp.internal',
     prevHash: pseudoHash('GENESIS_NODE_0'),
     hash: pseudoHash('LOG_ENTRY_2'),
   },
@@ -111,7 +111,7 @@ let mockAuditLog = [
     index: 3,
     timestamp: new Date(Date.now() - 1000 * 60 * 45).toISOString(),
     action: 'CRITICAL_PHISHING_FLAGGED',
-    actor: 's***@aegiscorp.internal',
+    actor: 's***@safeeyecorp.internal',
     prevHash: pseudoHash('LOG_ENTRY_2'),
     hash: pseudoHash('LOG_ENTRY_3'),
   },
@@ -119,7 +119,7 @@ let mockAuditLog = [
     index: 4,
     timestamp: new Date(Date.now() - 1000 * 60 * 15).toISOString(),
     action: 'PROMPT_REDACTION_EXECUTED',
-    actor: 'a***@aegiscorp.internal',
+    actor: 'a***@safeeyecorp.internal',
     prevHash: pseudoHash('LOG_ENTRY_3'),
     hash: pseudoHash('LOG_ENTRY_4'),
   },
@@ -247,11 +247,11 @@ const analyzePhishingText = (message, sender = '', subject = '') => {
     });
   }
 
-  if (sender && !sender.endsWith('@aegiscorp.com') && /aegis|security|admin/i.test(sender)) {
+  if (sender && !sender.endsWith('@safeeyecorp.com') && /safeeye|security|admin/i.test(sender)) {
     score += 25;
     flags.push({
       label: 'Sender Domain Spoofing',
-      explanation: 'Sender display name claims to be Aegis Security but email domain originates from external server.',
+      explanation: 'Sender display name claims to be SafeEye Security but email domain originates from external server.',
     });
   }
 

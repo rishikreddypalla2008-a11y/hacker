@@ -1,6 +1,6 @@
-# AegisAI Backend — Supabase & Express Gateway
+# SafeEyeAI Backend — Supabase & Express Gateway
 
-Node.js + Express backend service for AegisAI AI security, prompt redaction, phishing analysis, behavioral anomaly detection, and tamper-evident audit logging.
+Node.js + Express backend service for SafeEyeAI AI security, prompt redaction, phishing analysis, behavioral anomaly detection, and tamper-evident audit logging.
 
 ## Tech Stack
 - **Server Framework**: Node.js + Express.js
